@@ -4,6 +4,8 @@
 
 This program uses keylogger, a python script that records user inputs, this script is being used to record only specific key presses. So please do not mistake this as malware.
 
+Also this can only be ran in a desktop environment, and not from a codespace (I tested it, it doesn't work)
+
 ## Final Product
 
 I got a version of the program that is working, yay!!!
